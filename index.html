@@ -905,10 +905,10 @@
 // القائمة الرسمية الكاملة من ملف (الاسعار شهر 11.xlsx) مع صور المنتجات الأصلية
 // ============================================================================
 
-const CUP_COFFEE_STORAGE_KEY = 'cup_coffee_menu_v6_portable_b64';
-const CUP_COFFEE_SYNC_CHANNEL = 'cup_coffee_live_sync';
+var CUP_COFFEE_STORAGE_KEY = 'cup_coffee_menu_v6_portable_b64';
+var CUP_COFFEE_SYNC_CHANNEL = 'cup_coffee_live_sync';
 
-const DEFAULT_CUP_COFFEE_DATA = {
+var DEFAULT_CUP_COFFEE_DATA = {
   brand: {
     nameAr: 'كب كوفي',
     nameEn: 'CUP COFFEE',
@@ -1255,7 +1255,7 @@ try {
   localStorage.removeItem('cup_coffee_menu_v5_pro_design');
 } catch (e) {}
 
-const CupCoffeeStore = {
+var CupCoffeeStore = window.CupCoffeeStore = {
   channel: typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel(CUP_COFFEE_SYNC_CHANNEL) : null,
 
   getData() {
